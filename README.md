@@ -62,7 +62,7 @@ formação:  Gestão de Recursos Humanos  # em andamento
 ### ◇ 04 · onde me encontrar
 
 **↳** portfólio &nbsp;→&nbsp; [nicollycosta.com.br](https://nicollycosta.com.br/)<br>
-**↳** linkedin &nbsp;→&nbsp; [in/ncollycosta](https://www.linkedin.com/in/ncollycosta/)<br>
+**↳** linkedin &nbsp;→&nbsp; [in/nicollyycosta](https://www.linkedin.com/in/nicollyycosta/)<br>
 **↳** e-mail &nbsp;→&nbsp; [nicollycosta.rh@gmail.com](mailto:nicollycosta.rh@gmail.com)
 
 <br>
