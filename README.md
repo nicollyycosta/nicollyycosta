@@ -4,9 +4,9 @@
 
 # Nicolly Costa
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B6CFF&center=true&vCenter=true&width=520&lines=Tech+Recruiter;Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Prospec%C3%A7%C3%A3o+ativa+B2B;Pessoas+certas+no+lugar+certo.)](https://nicollycosta.com.br/)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B6CFF&center=true&vCenter=true&width=520&lines=Headhunter+na+RHF+Talentos;Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Vagas+de+Call+Center;Pessoas+certas+no+lugar+certo.)](https://nicollycosta.com.br/)
 
-<sub>tech recruiter &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; brasil, remoto</sub>
+<sub>headhunter &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; brasil, remoto</sub>
 
 </div>
 
@@ -19,12 +19,12 @@
 
 ### ◇ 00 · quem sou
 
-Eu encontro, converso e organizo. Sou **tech recruiter** e atuo com **recrutamento e seleção**, **hunting** e **prospecção ativa B2B**, com foco na captação de **Representantes Comerciais**. Gosto de processo bem amarrado: do primeiro contato ao agendamento com o cliente, cada etapa registrada e cada candidato com retorno.
+Eu encontro, converso e organizo. Sou **headhunter na RHF Talentos** e atuo com **recrutamento e seleção** e **hunting**, com foco em **vagas de Call Center**. Gosto de processo bem amarrado: do primeiro contato ao agendamento com o cliente, cada etapa registrada e cada candidato com retorno.
 
 ```yaml
 nome:      Nicolly Costa
-classe:    Tech Recruiter
-foco:      Representantes Comerciais
+classe:    Headhunter
+foco:      Vagas de Call Center
 modo:      remoto
 formação:  Gestão de Recursos Humanos  # em andamento
 ```
@@ -38,7 +38,7 @@ formação:  Gestão de Recursos Humanos  # em andamento
 | `▸` | **Hunting e sourcing** | busca ativa de perfis no LinkedIn |
 | `▸` | **Triagem de currículos** | leitura por requisitos da vaga |
 | `▸` | **Entrevistas** | conversa inicial e qualificação |
-| `▸` | **Prospecção ativa B2B** | captação de Representantes Comerciais |
+| `▸` | **Vagas de Call Center** | foco atual na RHF Talentos |
 | `▸` | **Processos organizados** | do primeiro contato ao agendamento |
 
 <br>
