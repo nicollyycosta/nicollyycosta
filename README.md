@@ -4,7 +4,7 @@
 
 # Nicolly Costa
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B6CFF&center=true&vCenter=true&width=520&lines=Tech+Recruiter;Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Prospec%C3%A7%C3%A3o+ativa+B2B;Pessoas+certas+no+lugar+certo.)](https://ncollycosta.github.io/)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B6CFF&center=true&vCenter=true&width=520&lines=Tech+Recruiter;Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Prospec%C3%A7%C3%A3o+ativa+B2B;Pessoas+certas+no+lugar+certo.)](https://nicollycosta.com.br/)
 
 <sub>tech recruiter &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; brasil, remoto</sub>
 
@@ -61,7 +61,7 @@ formação:  Gestão de Recursos Humanos  # em andamento
 
 ### ◇ 04 · onde me encontrar
 
-**↳** portfólio &nbsp;→&nbsp; [ncollycosta.github.io](https://ncollycosta.github.io/)<br>
+**↳** portfólio &nbsp;→&nbsp; [nicollycosta.com.br](https://nicollycosta.com.br/)<br>
 **↳** linkedin &nbsp;→&nbsp; [in/ncollycosta](https://www.linkedin.com/in/ncollycosta/)<br>
 **↳** e-mail &nbsp;→&nbsp; [nicollycosta.rh@gmail.com](mailto:nicollycosta.rh@gmail.com)
 
